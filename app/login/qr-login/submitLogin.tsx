@@ -60,7 +60,7 @@ export default function SubmitLoginScreen() {
   return (
     <View className="items-center justify-center flex-1 bg-white">
       <View className="items-center justify-center flex-1">
-        <Text className="mb-4 text-5xl font-bold text-blue-500">Vodka</Text>
+        <Text className="mb-4 text-5xl font-bold text-blue-500">ZaloLite</Text>
         <Text className="mb-2 text-xl font-bold">Xác nhận đăng nhập</Text>
         <Text className="px-10 mb-8 text-center text-gray-600 text-md">
           Bạn có muốn đăng nhập vào thiết bị này không?

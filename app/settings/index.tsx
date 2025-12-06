@@ -157,7 +157,7 @@ const SettingsScreen = () => {
         <FunctionButton
           disabled={true}
           icon={<InfoIcon size={23} color={Colors.light.PRIMARY_BLUE} />}
-          title="Thông tin về Vodka"
+          title="Thông tin về ZaloLite"
           onPress={() => {}}
           showBottomBorder={true}
         />

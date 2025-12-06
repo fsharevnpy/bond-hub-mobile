@@ -100,7 +100,7 @@ const PlusMenu: React.FC<PlusMenuProps> = ({
     {
       id: "zalo-calendar",
       icon: <Calendar size={24} color="#9CA3AF" />,
-      title: "Lịch vodka",
+      title: "Lịch ZaloLite",
       onPress: () => {
         onClose();
         // Navigate to calendar screen

@@ -105,7 +105,7 @@ const SignUpEmailScreen = () => {
           <CheckboxLabel>
             I agree to{" "}
             <Text className="text-blue-500 font-semibold">
-              Vodka Terms Of Service
+              ZaloLite Terms Of Service
             </Text>
           </CheckboxLabel>
         </Checkbox>
@@ -124,7 +124,7 @@ const SignUpEmailScreen = () => {
           <CheckboxLabel>
             I agree to{" "}
             <Text className="text-blue-500 font-semibold">
-              Vodka's Social Terms Of Service
+              ZaloLite's Social Terms Of Service
             </Text>
           </CheckboxLabel>
         </Checkbox>

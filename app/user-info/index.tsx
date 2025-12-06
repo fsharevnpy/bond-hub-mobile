@@ -175,7 +175,7 @@ export default function UserInfoScreen() {
         <View className="mt-2 px-8">
           <Text className="text-center text-gray-600 text-sm">
             {userInfo?.bio}
-            {/* Xin chào, tôi đang sử dụng ứng dụng Vodka để kết nối với bạn bè và người thân. */}
+            {/* Xin chào, tôi đang sử dụng ứng dụng ZaloLite để kết nối với bạn bè và người thân. */}
           </Text>
         </View>
 

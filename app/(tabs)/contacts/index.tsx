@@ -249,7 +249,7 @@ export default function ContactScreen() {
                 />
               }
               title="Danh bạ máy"
-              subtitle="Liên hệ có dùng Vodka"
+              subtitle="Liên hệ có dùng ZaloLite"
               onPress={() => router.push("/friend-contact/phoneContacts")}
             />
             <FunctionButton

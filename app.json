@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "Vodka",
-    "slug": "vodka-mobile",
+    "name": "Zalolite",
+    "slug": "zalolite-mobile",
     "version": "1.0.3",
     "orientation": "portrait",
-    "icon": "./assets/images/vodkaapp.png",
+    "icon": "./assets/images/zaloliteapp.png",
     "scheme": "myapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -29,14 +29,14 @@
           "processing"
         ],
         "BGTaskSchedulerPermittedIdentifiers": [
-          "com.vodka.mobile.refresh",
-          "com.vodka.mobile.background-fetch"
+          "com.zalolite.mobile.refresh",
+          "com.zalolite.mobile.background-fetch"
         ]
       }
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/images/vodkaapp.png",
+        "foregroundImage": "./assets/images/zaloliteapp.png",
         "backgroundColor": "#ffffff"
       },
       "permissions": [
@@ -52,7 +52,7 @@
         "android.permission.RECEIVE_BOOT_COMPLETED",
         "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
       ],
-      "package": "com.vodka.mobile",
+      "package": "com.zalolite.mobile",
       "allowBackup": true,
       "autoStart": true,
       "useNextNotificationsApi": true
@@ -60,7 +60,7 @@
     "web": {
       "bundler": "metro",
       "output": "static",
-      "favicon": "./assets/images/vodkaapp.png"
+      "favicon": "./assets/images/zaloliteapp.png"
     },
     "plugins": [
       "@config-plugins/react-native-webrtc",
@@ -68,7 +68,7 @@
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/vodkalogo.png",
+          "image": "./assets/images/zalolitelogo.png",
           "imageWidth": 200,
           "resizeMode": "contain",
           "backgroundColor": "#ffffff"
@@ -111,12 +111,12 @@
       [
         "expo-notifications",
         {
-          "icon": "./assets/images/vodkalogo.png",
+          "icon": "./assets/images/zalolitelogo.png",
           "color": "#ffffff",
           "sounds": ["./assets/sounds/notification.wav"],
           "mode": "production",
           "androidMode": "default",
-          "androidCollapsedTitle": "Vodka",
+          "androidCollapsedTitle": "ZaloLite",
           "iosDisplayInForeground": true
         }
       ],

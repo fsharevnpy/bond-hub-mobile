@@ -207,7 +207,7 @@ export default function SearchUserScreen() {
           </View>
         ) : searchQuery.length > 0 ? (
           <Text className="text-center py-8 text-gray-500">
-            Người dùng chưa có tài khoản Vodka hoặc chặn chức năng tìm kiếm từ
+            Người dùng chưa có tài khoản ZaloLite hoặc chặn chức năng tìm kiếm từ
             người lạ.
           </Text>
         ) : (

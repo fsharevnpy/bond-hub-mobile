@@ -65,7 +65,7 @@ export default function InfoScreen() {
           <CircleFadingArrowUp size={23} color={Colors.light.PRIMARY_BLUE} />
         }
         title={"Dữ liệu trên máy"}
-        description={"Quản lý dữ liệu Vodka của bạn"}
+        description={"Quản lý dữ liệu ZaloLite của bạn"}
         onPress={() => {}}
         showBottomBorder={true}
       />

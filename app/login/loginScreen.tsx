@@ -71,13 +71,13 @@ export default function LoginScreen() {
   return (
     <View className="flex-1 justify-center items-center bg-white">
       {/* Màn hình chính */}
-      <Text className="text-6xl font-bold mb-4 text-blue-500">Vodka</Text>
+      <Text className="text-6xl font-bold mb-4 text-blue-500">ZaloLite</Text>
       <Text className="text-xl mb-2 font-bold">
-        Gặp bằng chữ, chạm bằng tim.
+        Kết nối toàn bộ cõi mạng.
       </Text>
       <Text className="text-md mb-8 text-gray-400 text-center px-10">
-        Trò chuyện mọi lúc, mọi nơi. Nơi những dòng chữ mở lối cảm xúc, kết nối
-        con người không chỉ bằng lời nói, mà bằng sự thấu hiểu.
+        Giao lưu, kết nối, chuyện trò, bày tỏ cảm xúc, ...
+        Tất cả đều diễn ra tại đây.
       </Text>
 
       <TouchableOpacity
